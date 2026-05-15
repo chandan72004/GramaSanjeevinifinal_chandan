@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">ಗ್ರಾಮ ಸಂಜೀವಿನಿ</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="categories">ವರ್ಗಗಳು</string>
+    <string name="orders">ಆರ್ಡರ್‌ಗಳು</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="emergency_help">ತುರ್ತು ಸಹಾಯ</string>
+    <string name="emergency_title">ತುರ್ತು ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ</string>
+    <string name="snake_bite">ಹಾವು ಕಡಿತ</string>
+    <string name="heart_attack">ಹೃದಯಾಘಾತ</string>
+    <string name="cpr">ಸಿಪಿಆರ್ ಹಂತಗಳು</string>
+    <string name="emergency_contacts">ತುರ್ತು ಸಂಪರ್ಕ ಸಂಖ್ಯೆಗಳು</string>
+    <string name="search_placeholder">ಔಷಧಿಗಳನ್ನು ಹುಡುಕಿ...</string>
+    <string name="filter_category">ವರ್ಗ</string>
+    <string name="filter_price">ಬೆಲೆ</string>
+    <string name="filter_discount">ರಿಯಾಯಿತಿ</string>
+    <string name="low_high">ಕಡಿಮೆಯಿಂದ ಹೆಚ್ಚು</string>
+    <string name="set_reminder">ಜ್ಞಾಪನೆ ಹೊಂದಿಸಿ</string>
+    <string name="reminder_set">ಜ್ಞಾಪನೆ ಹೊಂದಿಸಲಾಗಿದೆ!</string>
+    <string name="take_med">ಔಷಧಿ ತೆಗೆದುಕೊಳ್ಳುವ ಸಮಯ</string>
+    <string name="pincode">ಪಿನ್‌ಕೋಡ್ ನಮೂದಿಸಿ</string>
+    <string name="nearby_stores">ಹತ್ತಿರದ ಅಂಗಡಿಗಳು</string>
+    <string name="checkout">ಚೆಕ್ಔಟ್</string>
+    <string name="place_order">ಆರ್ಡರ್ ಮಾಡಿ</string>
+    <string name="address">ವಿಳಾಸ</string>
+    <string name="payment_method">ಪಾವತಿ ವಿಧಾನ</string>
+    <string name="cod">ನಗದು ಪಾವತಿ</string>
+    <string name="upi">ಯುಪಿಐ</string>
+    <string name="card">ಕಾರ್ಡ್</string>
+    <string name="delivery_time">ವಿತರಣಾ ಸಮಯ</string>
+    <string name="fastest_delivery">ವೇಗದ ವಿತರಣೆ</string>
+    <string name="highest_discount">ಹೆಚ್ಚಿನ ರಿಯಾಯಿತಿ</string>
+    <string name="lowest_price">ಕಡಿಮೆ ಬೆಲೆ</string>
+    <string name="language">ಭಾಷೆ</string>
+</resources>

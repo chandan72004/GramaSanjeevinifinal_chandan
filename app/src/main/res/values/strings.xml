@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Grama Sanjeevini</string>
+    <string name="home">Home</string>
+    <string name="categories">Categories</string>
+    <string name="orders">Orders</string>
+    <string name="profile">Profile</string>
+    <string name="emergency_help">Emergency Help</string>
+    <string name="emergency_title">Emergency First Aid</string>
+    <string name="snake_bite">Snake Bite</string>
+    <string name="heart_attack">Heart Attack</string>
+    <string name="cpr">CPR Steps</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    <string name="search_placeholder">Search medicines...</string>
+    <string name="filter_category">Category</string>
+    <string name="filter_price">Price</string>
+    <string name="filter_discount">Discount</string>
+    <string name="low_high">Low to High</string>
+    <string name="set_reminder">Set Reminder</string>
+    <string name="reminder_set">Reminder Set!</string>
+    <string name="take_med">Time to take</string>
+    <string name="pincode">Enter Pincode</string>
+    <string name="nearby_stores">Nearby Stores</string>
+    <string name="checkout">Checkout</string>
+    <string name="place_order">Place Order</string>
+    <string name="address">Address</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="cod">Cash on Delivery</string>
+    <string name="upi">UPI</string>
+    <string name="card">Card</string>
+    <string name="delivery_time">Delivery Time</string>
+    <string name="fastest_delivery">Fastest Delivery</string>
+    <string name="highest_discount">Highest Discount</string>
+    <string name="lowest_price">Lowest Price</string>
+    <string name="language">Language</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "408225679265",
+    "project_id": "chandan-e91c0",
+    "storage_bucket": "chandan-e91c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408225679265:android:09c3752146592245eeade0",
+        "android_client_info": {
+          "package_name": "com.grama.sanjeevini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPLaoImN7cQLtRzBhk1aPqa9ug4FHXaaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
